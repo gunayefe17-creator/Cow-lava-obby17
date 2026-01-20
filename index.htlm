@@ -1,0 +1,7 @@
+echo "# Cow-lava-obby" >> README.md 
+git init 
+git add README.md 
+git commit -m "first commit" 
+git branch -M main 
+git remote add origin https://github.com/gunayefe17-creator/Cow-lava-obby.git
+ git push -u origin main
